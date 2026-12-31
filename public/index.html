@@ -22,7 +22,7 @@ input,select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var
 @media(max-width:900px){.nav nav{display:none}}@media(max-width:400px){.logo img:first-child{height:42px}.logo img:last-child{height:29px}.nav .btn{padding:8px 12px;font-size:14px}.nav .in{gap:10px}}
 </style>
 <script src="host.js"></script><div id="site"><p class="ban" id="ban" style="max-width:none"></p><header class="nav"><div class="in"><a class="logo" href="#top" aria-label="Sof Gold Seeds"><img src="img/mark.png" alt=""><img src="img/word.png" alt="Sof Gold Seeds"></a>
-<nav aria-label="Bo‘limlar"><a href="#urug">Urug‘lar</a><a href="#natija">Natijalar</a><a href="#video">Videolar</a><a href="#hisob">Hisoblash</a><a href="#buyurtma">Buyurtma</a></nav>
+<nav aria-label="Bo‘limlar"><a href="#urug">Urug‘lar</a><a href="#osish">O‘sishi</a><a href="#natija">Natijalar</a><a href="#video">Videolar</a><a href="#hisob">Hisoblash</a><a href="#buyurtma">Buyurtma</a></nav>
 <a class="btn yl" data-tel="s" href="tel:+998972521080">97 252 10 80</a></div></header>
 
 <style>
@@ -39,6 +39,15 @@ input,select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var
 @media(max-width:1000px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#list{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="urug"><div class="in"><div class="hd"><div><h2>Qaysi urug‘ sizga mos?</h2><p class="lead">Qopni bosing, urug‘i to‘kiladi. Narxi va borligini telefonda aniqlab beramiz.</p></div><div class="tabs" id="tabs" role="group" aria-label="Ekin turi"></div></div><div id="list"></div></div></section>
+
+<style>
+#osish{background:var(--g);color:#fff}.gw{position:relative}#gc{display:block;width:100%;height:clamp(500px,82vh,760px);background:#3f86bd}.go{position:absolute;inset:0;pointer-events:none;padding:clamp(20px,3vw,40px) max(5vw,16px)}.go>div{max-width:1240px;margin:auto;text-shadow:0 2px 12px #0b2a4899}.go h2{max-width:11em}.gk{display:flex;align-items:baseline;gap:3px;margin-top:10px;font:400 clamp(24px,3vw,32px)/1 Anton,Impact,sans-serif}.gk b{font-size:clamp(76px,12vw,140px);font-weight:400;line-height:1;color:var(--y);font-variant-numeric:tabular-nums}
+.gb{padding:22px max(5vw,16px) 40px}.gb>.in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 32px;align-items:center}.gb h3{font-size:clamp(26px,3vw,34px);color:var(--y)}.gb .d{min-height:3.1em;margin-top:6px}.gm{display:flex;gap:28px;margin:0}.gm dt{font-size:14px;color:#cfe2cf}.gm dd{margin:0;font:400 28px/1.2 Anton,Impact,sans-serif;min-width:3.2em}.gc2{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}#gp{min-width:190px}
+#gr{appearance:none;-webkit-appearance:none;min-height:44px;padding:0;margin:0;border:0;background:linear-gradient(90deg,var(--y) var(--p,0%),#ffffff3d 0) center/100% 8px no-repeat;cursor:pointer}#gr::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:7px solid #c99a24}#gr::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:7px solid #c99a24}#gs{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px}#gs button{flex:1 0 auto;min-height:44px;padding:8px 14px;background:#ffffff1f;color:#fff;font-size:15px}#gs [aria-pressed=true]{background:var(--y);color:#10261a}.gb small{grid-column:1/-1;font-size:14px;color:#cfe2cf}
+@media(max-width:700px){#gc{height:min(118vw,600px)}.gb>.in{grid-template-columns:minmax(0,1fr)}.gc2{grid-template-columns:minmax(0,1fr);gap:4px}#gp{width:100%}.gm{justify-content:space-between}}
+</style>
+<section id="osish"><div class="gw"><canvas id="gc" role="img" aria-label="Makkaning urug‘dan hosilgacha o‘sishi animatsiyasi"></canvas><div class="go"><div><h2>Urug‘dan hosilgacha</h2><div class="gk"><b id="gn">0</b>-kun</div></div></div></div>
+<div class="gb"><div class="in"><div><h3 id="gt">Ekish</h3><p class="d" id="gx"></p></div><dl class="gm"><div><dt>Bo‘yi</dt><dd id="gh">0 sm</dd></div><div><dt>Ildizi</dt><dd id="gd">0 sm</dd></div></dl><div class="gc2"><button class="yl" id="gp">O‘sishini ko‘rish</button><input type="range" id="gr" min="0" max="8" step="0.01" value="0" aria-label="O‘sish kuni"></div><div id="gs" role="group" aria-label="Bosqichlar"></div><small>Muddat va o‘lchamlar taxminiy: nav, ob-havo, suv va yerga qarab o‘zgaradi. Don uchun makka silosdan kechroq yig‘iladi.</small></div></div></section>
 
 <style>
 #natija{background:var(--y);color:#10261a}.rg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:end}.rg svg{width:100%;height:auto;display:block}.fig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;margin-top:32px}.fig div{border-top:3px solid #10261a;padding-top:12px}.fig b{display:block;font:400 clamp(29px,3.700vw,50px)/1.05 Anton,Impact,sans-serif;white-space:nowrap}.fig span{display:block;margin-top:6px;font-size:15px}.note{margin-top:28px;font-size:14px}
@@ -130,5 +139,5 @@ $('st').textContent=ok?'Hozir yuborilmadi. Buyurtma matni nusxalandi, uni Instag
 calc();msg();
 }
 </script>
-<script src="admin.js"></script><script src="seeds.js"></script>
+<script src="admin.js"></script><script src="seeds.js"></script><script src="grow.js"></script>
 </body></html>
